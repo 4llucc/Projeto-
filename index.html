@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taverna do Luc </title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+ 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen p-4 flex flex-col items-center">
+
+ 
+    <canvas id="stars-canvas"></canvas>
+
+    
+    <div id="main-container" class="rounded-3xl shadow-2xl p-6 md:p-10 max-w-4xl w-full transform transition-all duration-500 hover:scale-[1.01] hover:shadow-3xl relative z-10 mt-16">
+
+        
+        <nav class="flex justify-center flex-wrap space-x-2 sm:space-x-4 mb-8">
+            <button id="home-button" data-tab="home-section"
+                    class="tab-button px-6 py-3 rounded-full text-sm sm:text-base font-semibold transition-all duration-300 transform scale-100 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg">
+                Início
+            </button>
+            <button id="services-button" data-tab="services-section"
+                    class="tab-button px-6 py-3 rounded-full text-sm sm:text-base font-semibold transition-all duration-300 transform scale-100 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg">
+                Serviços
+            </button>
+            <button id="projects-button" data-tab="projects-section"
+                    class="tab-button px-6 py-3 rounded-full text-sm sm:text-base font-semibold transition-all duration-300 transform scale-100 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg">
+                Projetos
+            </button>
+            <button id="contact-button" data-tab="contact-section"
+                    class="tab-button px-6 py-3 rounded-full text-sm sm:text-base font-semibold transition-all duration-300 transform scale-100 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg">
+                Contato
+            </button>
+        </nav>
+
+      
+        <div id="content-container">
+
+           
+            <div id="home-section" class="tab-content fade-in">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-center">Sobre Mim</h2>
+                <p class="text-lg leading-relaxed text-center">
+                     Eu sou um estudante de Análise e Desenvolvimento de Sistemas (ADS). Este é um projeto de portfólio para demonstrar algumas das minhas habilidades em desenvolvimento web.
+                    Sinta-se à vontade para explorar as diferentes seções e conhecer mais sobre meus serviços e projetos.
+                </p>
+                <div class="mt-8 flex justify-center">
+                    
+                </div>
+                
+                <div class="mt-8 flex justify-center">
+                    <button id="projects-button-2" data-tab="projects-section"
+                            class="tab-button button-style"> 
+                        Ver Meus Projetos
+                    </button>
+                </div>
+            </div>
+
+        
+            <div id="services-section" class="tab-content hidden">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-center">Nossos Serviços</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-xl shadow-md transition-all duration-300 card-animation">
+                        <h3 class="text-2xl font-semibold mb-2">Desenvolvimento Web</h3>
+                        <p>Criamos websites personalizados e aplicativos robustos com as últimas tecnologias do mercado.</p>
+                    </div>
+                    <div class="p-6 rounded-xl shadow-md transition-all duration-300 card-animation">
+                        <h3 class="text-2xl font-semibold mb-2">Design UX/UI</h3>
+                        <p>Focamos em interfaces intuitivas e experiências de usuário impecáveis para engajar seu público.</p>
+                    </div>
+                    <div class="p-6 rounded-xl shadow-md transition-all duration-300 card-animation">
+                        <h3 class="text-2xl font-semibold mb-2">Consultoria Técnica</h3>
+                        <p>Oferecemos consultoria especializada para otimizar seu projeto e resolver desafios tecnológicos.</p>
+                    </div>
+                    <div class="p-6 rounded-xl shadow-md transition-all duration-300 card-animation">
+                        <h3 class="text-2xl font-semibold mb-2">Suporte</h3>
+                        <p>Garantimos suporte contínuo para manter sua aplicação funcionando sem problemas.</p>
+                    </div>
+                </div>
+            </div>
+
+          
+            <div id="projects-section" class="tab-content hidden">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-center">Meus Projetos</h2>
+                <p class="text-lg mb-6 text-center">
+                    Aqui estão alguns dos projetos em que trabalhei. Clique nos links para ver mais detalhes!
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-xl shadow-md flex flex-col items-center transition-all duration-300 card-animation">
+                        <img src="https://cdn.discordapp.com/attachments/1403004321926480134/1403802111291949086/ENTRADA-CIDADE.jpg?ex=68abfdd8&is=68aaac58&hm=34a131d43d723cd7ebcf02f1800c070cfcb3ca3fa07c87ac21dc795e4a7105fa&" alt="Imagem do Projeto 1" class="rounded-lg mb-4">
+                        <h3 class="text-2xl font-semibold mb-2">RivieraCity</h3>
+                        <p class="text-center">Uma cidade de gtaRp criada com um amigo Ribeiro.</p>
+                        <a href="fivem://connect/104.234.65.127" class="mt-4 px-6 py-2 rounded-full text-sm font-semibold text-white transition-colors duration-200 button-style">Ver Projeto</a>
+                    </div>
+                    <div class="p-6 rounded-xl shadow-md flex flex-col items-center transition-all duration-300 card-animation">
+                        <img src="https://cdn.discordapp.com/attachments/1213657648554315808/1304311191291695158/PSD_BANNER_SERVER_DISCORD.png?ex=68abef74&is=68aa9df4&hm=fee326b8265734814c45973c4552b03d4570f9cba92704a4e01886382f0ef101&" alt="Imagem do Projeto 2" class="rounded-lg mb-4">
+                       
+                        <h3 class="text-2xl font-semibold mb-2">Em breve</h3>
+                        <p class="text-center">Em breve novo projeto.</p>
+                        <a href="#" class="mt-4 px-6 py-2 rounded-full text-sm font-semibold text-white transition-colors duration-200 button-style">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Seção de Contato -->
+            <div id="contact-section" class="tab-content hidden">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-center">Entre em Contato</h2>
+                <p class="text-lg mb-6 text-center">
+                    Estamos prontos para ouvir suas ideias e transformá-las em realidade.
+                    Envie-nos uma mensagem!
+                </p>
+                <!-- Formspree: Alteração do formulário para enviar dados -->
+                <form action="https://formspree.io/f/xovnawzp" method="POST" class="space-y-4">
+                    <input type="text" name="name" placeholder="Seu Nome" class="w-full p-4 border-2 rounded-lg focus:outline-none focus:ring-2 transition-colors">
+                    <input type="email" name="email" placeholder="Seu Email" class="w-full p-4 border-2 rounded-lg focus:outline-none focus:ring-2 transition-colors">
+                    <textarea name="message" placeholder="Sua Mensagem" rows="4" class="w-full p-4 border-2 rounded-lg focus:outline-none focus:ring-2 transition-colors"></textarea>
+                    <button type="submit" class="w-full py-4 rounded-lg font-semibold text-white transition-colors duration-200 shadow-md button-style">
+                        Enviar
+                    </button>
+                </form>
+
+                <!-- Seção de redes sociais -->
+                <div class="mt-8">
+                    <h3 class="text-xl font-bold mb-4 text-center">Redes Sociais</h3>
+                    <div class="flex justify-center flex-wrap space-x-4">
+                        <!-- Links de redes sociais com ícones e animação de hover -->
+                        <a href="https://discord.gg/xc4rBXq2cE" target="_blank" class="social-link button-style">
+                            <i class="fab fa-discord text-xl"></i>
+                            <span class="hidden sm:inline">Discord</span>
+                        </a>
+                        <a href="https://www.instagram.com/erick_lm32/" target="_blank" class="social-link button-style">
+                            <i class="fab fa-instagram text-xl"></i>
+                            <span class="hidden sm:inline">Instagram</span>
+                        </a>
+                        <a href="https://github.com/4llucc" target="_blank" class="social-link button-style">
+                            <i class="fab fa-github text-xl"></i>
+                            <span class="hidden sm:inline">GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Rodapé com o texto de direitos autorais -->
+    <footer class="mt-8 mb-4">
+        <p class="text-sm text-gray-400 text-center">&copy; 2024 TavernadoLuc. Todos os direitos reservados.</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
