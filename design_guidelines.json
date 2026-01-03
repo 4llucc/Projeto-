@@ -1,0 +1,171 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "IBM Plex Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#5865F2",
+          "foreground": "#FFFFFF",
+          "hover": "#4752C4"
+        },
+        "secondary": {
+          "DEFAULT": "#EB459E",
+          "foreground": "#FFFFFF"
+        },
+        "background": {
+          "DEFAULT": "#020617",
+          "layer_1": "#0f172a",
+          "layer_2": "#1e293b"
+        },
+        "accent": {
+          "cyan": "#00E5FF",
+          "green": "#10B981",
+          "red": "#EF4444"
+        },
+        "text": {
+          "primary": "#F8FAFC",
+          "secondary": "#94A3B8",
+          "muted": "#64748B"
+        }
+      },
+      "gradients": {
+        "hero": "bg-gradient-to-br from-indigo-900 via-slate-900 to-black",
+        "card_glow": "bg-gradient-to-b from-white/5 to-transparent",
+        "text_gradient": "bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-cyan-400"
+      }
+    },
+    "layout": {
+      "grid_system": {
+        "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6",
+        "music_player": "grid grid-cols-1 lg:grid-cols-3 gap-8",
+        "cards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      },
+      "spacing": {
+        "container_padding": "p-6 md:p-8 lg:p-12",
+        "section_gap": "gap-8",
+        "element_gap": "gap-4"
+      },
+      "containers": {
+        "main": "max-w-7xl mx-auto w-full",
+        "glass_panel": "bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-[#5865F2] hover:bg-[#4752C4] text-white font-semibold py-2.5 px-6 rounded-full transition-all duration-200 shadow-[0_0_20px_rgba(88,101,242,0.3)] hover:shadow-[0_0_30px_rgba(88,101,242,0.5)] hover:-translate-y-0.5",
+        "secondary": "bg-white/10 hover:bg-white/20 text-white font-medium py-2.5 px-6 rounded-full backdrop-blur-md transition-all border border-white/5",
+        "ghost": "hover:bg-white/5 text-slate-300 hover:text-white transition-colors rounded-lg px-4 py-2"
+      },
+      "cards": {
+        "base": "bg-slate-900/50 backdrop-blur-md border border-white/10 rounded-xl p-6 hover:border-indigo-500/30 transition-colors duration-300 group relative overflow-hidden",
+        "interactive": "cursor-pointer hover:bg-slate-800/50 hover:shadow-lg hover:shadow-indigo-500/10 transition-all duration-300"
+      },
+      "inputs": {
+        "base": "bg-slate-950/50 border border-slate-800 focus:border-[#5865F2] focus:ring-1 focus:ring-[#5865F2] rounded-lg px-4 py-3 text-slate-200 placeholder:text-slate-600 transition-all outline-none"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-slate-900/70 border border-white/10",
+      "neon_glow": "shadow-[0_0_15px_rgba(88,101,242,0.4)]",
+      "gradients": "bg-gradient-to-br from-slate-900 to-slate-950",
+      "borders": "border border-white/5"
+    },
+    "motion": {
+      "transitions": {
+        "default": "transition-all duration-200 ease-out",
+        "slow": "transition-all duration-500 ease-in-out"
+      },
+      "animations": {
+        "fade_in": {
+          "initial": { "opacity": 0, "y": 10 },
+          "animate": { "opacity": 1, "y": 0 },
+          "transition": { "duration": 0.4 }
+        },
+        "hover_lift": {
+          "whileHover": { "y": -4 }
+        }
+      }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.unsplash.com/photo-1764258559704-0b7f0f02cae0?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Abstract neon purple streaks",
+        "usage": "Login page background, Hero section overlay"
+      },
+      "music_bg": {
+        "url": "https://images.unsplash.com/photo-1617994452722-4145e196248b?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Blue sound wave visualization",
+        "usage": "Music player background, Now Playing card"
+      },
+      "verification_hero": {
+        "url": "https://images.unsplash.com/photo-1639503547276-90230c4a4198?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Security shield concept",
+        "usage": "Verification page header"
+      },
+      "abstract_texture": {
+        "url": "https://images.unsplash.com/photo-1762281429401-3bd99b5e4e7d?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Purple wavy lines",
+        "usage": "Sidebar background texture, Card accents"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, size 20px or 24px"
+    }
+  },
+  "implementation_guide": {
+    "file_structure": {
+      "components": "/app/frontend/src/components",
+      "pages": "/app/frontend/src/pages",
+      "layouts": "/app/frontend/src/layouts"
+    },
+    "steps": [
+      "1. Install dependencies: framer-motion, lucide-react, clsx, tailwind-merge",
+      "2. Update tailwind.config.js with the new color palette and font families",
+      "3. Create the 'Layout' component with the Sidebar and Topbar",
+      "4. Implement the 'Dashboard' page with the grid system",
+      "5. Build the 'Music Player' with the visualizer background",
+      "6. Create the 'Verification' page with the shield imagery"
+    ],
+    "rules": [
+      "Use .js or .jsx extension for all files.",
+      "Do NOT use TypeScript syntax.",
+      "Ensure all interactive elements have data-testid attributes.",
+      "Use 'Manrope' for all headings and 'IBM Plex Sans' for body text.",
+      "Always use the glassmorphism classes for containers.",
+      "Never use pure black (#000000); use the dark slate palette."
+    ]
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use generic gradients.",
+      "Do not use 'Inter' font.",
+      "Do not center text by default.",
+      "Do not use transparent backgrounds without blur."
+    ],
+    "must_do": [
+      "Use 2-3x more padding than usual.",
+      "Add micro-interactions to every button.",
+      "Use the provided image URLs for visual richness."
+    ]
+  }
+}
