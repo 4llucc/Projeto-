@@ -43,6 +43,11 @@ const Verification = () => {
   };
 
   const updateConfig = async () => {
+    if (!selectedGuild) {
+      alert('Por favor, selecione um servidor primeiro');
+      return;
+    }
+    
     try {
       await axios.post(`${API}/verification`, {
         ...config,
